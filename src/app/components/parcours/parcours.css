@@ -1,0 +1,104 @@
+.parcours {
+  padding: 5rem 1.5rem;
+  background: #0d1420;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.section-title {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #4f9dff;
+  margin: 0.6rem auto 0;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: linear-gradient(180deg, #4f9dff, rgba(79, 157, 255, 0.1));
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 2.5rem;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -2rem;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #4f9dff;
+  box-shadow: 0 0 0 4px rgba(79, 157, 255, 0.15);
+}
+
+.timeline-content {
+  background: #131c2c;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 1.3rem 1.5rem;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateX(6px);
+  border-color: rgba(79, 157, 255, 0.4);
+  box-shadow: 0 8px 24px rgba(79, 157, 255, 0.12);
+}
+
+.timeline-year {
+  display: inline-block;
+  color: #4f9dff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(79, 157, 255, 0.1);
+  padding: 0.2rem 0.7rem;
+  border-radius: 20px;
+  margin-bottom: 0.6rem;
+}
+
+.timeline-content h3 {
+  color: #fff;
+  font-size: 1.1rem;
+  margin: 0 0 0.3rem;
+}
+
+.timeline-place {
+  color: #8b96a8;
+  font-size: 0.85rem;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-desc {
+  color: #a7b3c4;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}

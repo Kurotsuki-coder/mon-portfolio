@@ -1,0 +1,13 @@
+<section id="skills" class="skills" appScrollReveal>
+  <div class="container">
+    <h2 class="section-title">Compétences</h2>
+    <div class="skills-grid">
+      <div class="skill-card" *ngFor="let group of skillGroups">
+        <h3>{{ group.title }}</h3>
+        <div class="tags">
+          <span class="tag" *ngFor="let tag of group.tags">{{ tag }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

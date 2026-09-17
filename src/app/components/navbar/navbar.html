@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">MG<span>.</span></a>
+    <ul class="nav-links" [class.active]="menuOpen">
+      <li><a (click)="closeMenu()" href="#home">Accueil</a></li>
+      <li><a (click)="closeMenu()" href="#about">À propos</a></li>
+      <li><a (click)="closeMenu()" href="#parcours">Parcours</a></li>
+      <li><a (click)="closeMenu()" href="#skills">Compétences</a></li>
+      <li><a (click)="closeMenu()" href="#projects">Projets</a></li>
+      <li><a (click)="closeMenu()" href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" (click)="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>

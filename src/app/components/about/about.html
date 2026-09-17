@@ -1,0 +1,41 @@
+<section id="about" class="about" appScrollReveal>
+  <div class="container">
+    <h2 class="section-title">À propos de moi</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          Actuellement en <strong>Licence 3 Génie Logiciel</strong> à l'ISI (Institut Supérieur
+          d'Informatique) de Dakar, je m'intéresse particulièrement à l'infrastructure
+          informatique et à la supervision de systèmes.
+        </p>
+        <p>
+          J'ai construit mes compétences à travers plusieurs projets concrets : développement
+          d'applications avec <strong>Java, C# et Laravel</strong>, gestion de bases de données,
+          et création d'interfaces web en <strong>HTML/CSS</strong>. Curieux et autonome, j'aime
+          explorer de nouvelles technologies et résoudre des problèmes techniques par moi-même.
+        </p>
+        <div class="languages">
+          <span class="badge">🇫🇷 Français — Bilingue</span>
+          <span class="badge">🇬🇧 Anglais — Courant</span>
+        </div>
+      </div>
+      <div class="about-info">
+        <div class="info-item">
+          <span class="label">Formation actuelle</span>
+          <span class="value">Licence 3 Génie Logiciel — ISI Dakar (en cours)</span>
+        </div>
+        <div class="info-item">
+          <span class="label">Diplômes</span>
+          <span class="value">Bac Scientifique (S2) — 2023<br>A2 Anglais, British Council — 2024</span>
+        </div>
+        <div class="info-item">
+          <span class="label">Localisation</span>
+          <span class="value">Dakar, Sénégal</span>
+        </div>
+        <div class="qualities">
+          <span *ngFor="let q of qualities" class="quality-tag">{{ q }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

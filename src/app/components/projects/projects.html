@@ -1,0 +1,21 @@
+<section id="projects" class="projects" appScrollReveal>
+  <div class="container">
+    <h2 class="section-title">Projets</h2>
+    <div class="projects-grid">
+      <div class="project-card" *ngFor="let p of projects">
+        <div class="project-header">
+          <h3>{{ p.title }}</h3>
+          <span class="project-type">{{ p.type }}</span>
+        </div>
+        <p>{{ p.description }}</p>
+        <div class="tags">
+          <span class="tag" *ngFor="let t of p.tech">{{ t }}</span>
+        </div>
+        <a *ngIf="p.link" [href]="p.link" target="_blank" class="project-link">Voir le projet →</a>
+      </div>
+    </div>
+    <div class="projects-more">
+      <a [href]="githubProfile" target="_blank" class="btn btn-outline">Voir plus sur GitHub →</a>
+    </div>
+  </div>
+</section>
